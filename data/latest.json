@@ -1,11 +1,11 @@
 {
  "schema": "arw-latest/1",
- "generated_at": "2026-12-01T21:58:26.746468+00:00",
- "generated_at_brisbane": "02 Dec 2026 07:58 AEST",
+ "generated_at": "2026-12-02T03:54:21.079225+00:00",
+ "generated_at_brisbane": "02 Dec 2026 13:54 AEST",
  "signal_index": {
   "id": "SIGNAL-INDEX",
   "version": "0.1.0-experimental",
-  "value": 30.0,
+  "value": 37.5,
   "weights": {
    "gdp_2q": 0.4,
    "sahm": 0.3,
@@ -15,7 +15,7 @@
   "inputs": {
    "gdp_2q": 0.0,
    "sahm": 100.0,
-   "gdppc_2q": 0.0,
+   "gdppc_2q": 50.0,
    "emp_3m": 0.0
   },
   "note": "Experimental stress score 0-100. Not a recession probability. Not validated against Australian history."
@@ -26,7 +26,7 @@
     "id": 1,
     "name": "Household squeeze",
     "check": "Real GDP per person fell in the latest quarter or over the past year",
-    "observed": false
+    "observed": true
    },
    {
     "id": 2,
@@ -46,11 +46,11 @@
  },
  "indicators": {
   "gdp_real": {
-   "latest_period": "2026-Q2",
-   "level": 699461.0,
-   "qoq_calc": 0.4195,
-   "qoq_published": 0.4,
-   "annual": 2.1376,
+   "latest_period": "2026-Q3",
+   "level": 720867.0,
+   "qoq_calc": 0.3374,
+   "qoq_published": 0.3,
+   "annual": 1.9092,
    "consecutive_declines": 0,
    "rule": {
     "id": "R-GDP-2Q",
@@ -60,420 +60,420 @@
    },
    "history": [
     [
-     "2020-Q3",
-     3.4382
-    ],
-    [
      "2020-Q4",
-     3.4275
+     3.3677
     ],
     [
      "2021-Q1",
-     2.2494
+     2.3576
     ],
     [
      "2021-Q2",
-     0.7496
+     0.6281
     ],
     [
      "2021-Q3",
-     -1.7581
+     -1.6247
     ],
     [
      "2021-Q4",
-     3.6773
+     3.5949
     ],
     [
      "2022-Q1",
-     1.0029
+     0.9654
     ],
     [
      "2022-Q2",
-     0.9043
+     0.8064
     ],
     [
      "2022-Q3",
-     0.4555
+     0.4854
     ],
     [
      "2022-Q4",
-     0.8542
+     0.7492
     ],
     [
      "2023-Q1",
-     0.5706
+     0.6607
     ],
     [
      "2023-Q2",
-     0.3478
+     0.397
     ],
     [
      "2023-Q3",
-     0.3706
+     0.1769
     ],
     [
      "2023-Q4",
-     0.0325
+     0.0979
     ],
     [
      "2024-Q1",
-     0.3446
+     0.2933
     ],
     [
      "2024-Q2",
-     0.1689
+     0.1812
     ],
     [
      "2024-Q3",
-     0.2727
+     0.3129
     ],
     [
      "2024-Q4",
-     0.4406
+     0.6771
     ],
     [
      "2025-Q1",
-     0.3923
+     0.4548
     ],
     [
      "2025-Q2",
-     0.7804
+     0.8552
     ],
     [
      "2025-Q3",
-     0.5036
+     0.4179
     ],
     [
      "2025-Q4",
-     0.9124
+     0.7825
     ],
     [
      "2026-Q1",
-     0.2862
+     0.2585
     ],
     [
      "2026-Q2",
-     0.4195
+     0.5181
+    ],
+    [
+     "2026-Q3",
+     0.3374
     ]
    ]
   },
   "gdp_pc_real": {
-   "latest_period": "2026-Q2",
-   "level": 24971.0,
-   "qoq_calc": 0.0361,
+   "latest_period": "2026-Q3",
+   "level": 25664.0,
+   "qoq_calc": -0.0078,
    "qoq_published": 0.0,
-   "annual": 0.6814,
-   "consecutive_declines": 0,
+   "annual": 0.5209,
+   "consecutive_declines": 1,
    "rule": {
     "id": "R-GDPPC-2Q",
     "version": "0.1.0",
     "met": false,
-    "proximity": 0.0
+    "proximity": 50.0
    },
    "history": [
     [
-     "2020-Q3",
-     3.4958
-    ],
-    [
      "2020-Q4",
-     3.3995
+     3.3398
     ],
     [
      "2021-Q1",
-     2.29
+     2.3993
     ],
     [
      "2021-Q2",
-     0.5391
+     0.4165
     ],
     [
      "2021-Q3",
-     -1.8379
+     -1.7072
     ],
     [
      "2021-Q4",
-     3.3652
+     3.2829
     ],
     [
      "2022-Q1",
-     0.5809
+     0.5501
     ],
     [
      "2022-Q2",
-     0.4091
+     0.3087
     ],
     [
      "2022-Q3",
-     -0.1198
+     -0.0935
     ],
     [
      "2022-Q4",
-     0.236
+     0.1365
     ],
     [
      "2023-Q1",
-     -0.0439
+     0.0467
     ],
     [
      "2023-Q2",
-     -0.2874
+     -0.2452
     ],
     [
      "2023-Q3",
-     -0.2562
+     -0.4526
     ],
     [
      "2023-Q4",
-     -0.4816
+     -0.4076
     ],
     [
      "2024-Q1",
-     -0.121
+     -0.1653
     ],
     [
      "2024-Q2",
-     -0.214
+     -0.2129
     ],
     [
      "2024-Q3",
-     -0.0971
+     -0.0514
     ],
     [
      "2024-Q4",
-     0.0648
+     0.2925
     ],
     [
      "2025-Q1",
-     -0.0081
+     0.0749
     ],
     [
      "2025-Q2",
-     0.4008
+     0.4883
     ],
     [
      "2025-Q3",
-     0.129
+     0.047
     ],
     [
      "2025-Q4",
-     0.5678
+     0.4465
     ],
     [
      "2026-Q1",
-     -0.0521
+     -0.0897
     ],
     [
      "2026-Q2",
-     0.0361
+     0.1717
+    ],
+    [
+     "2026-Q3",
+     -0.0078
     ]
    ]
   },
   "saving_ratio": {
-   "latest_period": "2026-Q2",
-   "value": 6.5,
-   "pp_change": 0.1,
-   "pp_change_annual": 0.6,
+   "latest_period": "2026-Q3",
+   "value": 5.1,
+   "pp_change": -0.2,
+   "pp_change_annual": -0.5,
    "history": [
     [
-     "2020-Q3",
-     20.1
-    ],
-    [
      "2020-Q4",
-     13.9
+     13.6
     ],
     [
      "2021-Q1",
-     13.8
+     13.5
     ],
     [
      "2021-Q2",
-     11.5
+     10.9
     ],
     [
      "2021-Q3",
-     20.1
+     19.7
     ],
     [
      "2021-Q4",
-     12.9
+     12.4
     ],
     [
      "2022-Q1",
-     11.2
+     10.9
     ],
     [
      "2022-Q2",
-     8.5
-    ],
-    [
-     "2022-Q3",
      7.8
     ],
     [
+     "2022-Q3",
+     7.5
+    ],
+    [
      "2022-Q4",
-     4.1
+     3.7
     ],
     [
      "2023-Q1",
-     2.3
+     2.2
     ],
     [
      "2023-Q2",
-     2.0
-    ],
-    [
-     "2023-Q3",
      1.8
     ],
     [
+     "2023-Q3",
+     1.7
+    ],
+    [
      "2023-Q4",
-     3.4
+     3.0
     ],
     [
      "2024-Q1",
-     2.8
+     2.5
     ],
     [
      "2024-Q2",
-     3.2
+     2.8
     ],
     [
      "2024-Q3",
-     4.9
+     4.6
     ],
     [
      "2024-Q4",
-     5.5
+     5.2
     ],
     [
      "2025-Q1",
-     6.8
+     6.2
     ],
     [
      "2025-Q2",
-     5.9
+     5.1
     ],
     [
      "2025-Q3",
-     6.1
+     5.6
     ],
     [
      "2025-Q4",
-     7.2
+     6.5
     ],
     [
      "2026-Q1",
-     6.4
+     5.6
     ],
     [
      "2026-Q2",
-     6.5
+     5.3
+    ],
+    [
+     "2026-Q3",
+     5.1
     ]
    ]
   },
   "terms_of_trade": {
-   "latest_period": "2026-Q2",
-   "value": 94.8,
-   "qoq_calc": -1.5576,
-   "annual": -0.5247,
+   "latest_period": "2026-Q3",
+   "value": 101.4,
+   "qoq_calc": 2.2177,
+   "annual": 2.1148,
    "history": [
     [
-     "2020-Q3",
-     87.3
-    ],
-    [
      "2020-Q4",
-     90.3
+     93.8
     ],
     [
      "2021-Q1",
-     96.7
+     100.5
     ],
     [
      "2021-Q2",
-     106.5
+     110.4
     ],
     [
      "2021-Q3",
-     106.6
+     110.9
     ],
     [
      "2021-Q4",
-     98.5
+     102.5
     ],
     [
      "2022-Q1",
-     106.8
+     111.3
     ],
     [
      "2022-Q2",
-     115.8
+     120.4
     ],
     [
      "2022-Q3",
-     110.0
+     114.6
     ],
     [
      "2022-Q4",
-     106.3
+     110.7
     ],
     [
      "2023-Q1",
-     108.4
+     112.9
     ],
     [
      "2023-Q2",
-     102.2
+     106.1
     ],
     [
      "2023-Q3",
-     99.2
+     103.3
     ],
     [
      "2023-Q4",
-     101.6
+     105.9
     ],
     [
      "2024-Q1",
-     100.9
+     105.2
     ],
     [
      "2024-Q2",
-     98.4
+     102.3
     ],
     [
      "2024-Q3",
-     95.5
+     99.7
     ],
     [
      "2024-Q4",
-     96.7
+     101.1
     ],
     [
      "2025-Q1",
-     96.1
+     100.2
     ],
     [
      "2025-Q2",
-     95.3
+     98.9
     ],
     [
      "2025-Q3",
-     95.2
+     99.3
     ],
     [
      "2025-Q4",
-     95.3
+     100.1
     ],
     [
      "2026-Q1",
-     96.3
+     100.8
     ],
     [
      "2026-Q2",
-     94.8
+     99.2
+    ],
+    [
+     "2026-Q3",
+     101.4
     ]
    ]
   },
@@ -1006,22 +1006,22 @@
   "ABS_NA_KEY": {
    "publisher": "ABS",
    "title": "Australian National Accounts: National Income, Expenditure and Product",
-   "last_check_at": "2026-12-01T21:58:26.746468+00:00",
+   "last_check_at": "2026-12-02T03:54:21.079225+00:00",
    "state": "current",
    "last_error": null,
-   "content_hash": "d84e0247621ed23e72889a7ae15d9f64c078adff79d3a30031a5ce8ccd18bd2d",
-   "last_success_at": "2026-10-30T10:28:42.046801+00:00",
+   "content_hash": "347a023465a907cb2eeba50d45642cdd0254297ffe34c0a1f6138fea6029971d",
+   "last_success_at": "2026-12-02T03:54:21.079225+00:00",
    "parser_version": "0.1.0",
-   "download_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2026/5206001_Key_Aggregates.xlsx",
-   "release_at": "2026-09-02T11:30:00+10:00",
-   "reference_period": "June 2026",
-   "next_release_date": "2026-12-02",
-   "final_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2026/5206001_Key_Aggregates.xlsx"
+   "download_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026/5206001_Key_Aggregates.xlsx",
+   "release_at": "2026-12-02T11:30:00+11:00",
+   "reference_period": "September 2026",
+   "next_release_date": "2027-03-03",
+   "final_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026/5206001_Key_Aggregates.xlsx"
   },
   "ABS_LF_MAIN": {
    "publisher": "ABS",
    "title": "Labour Force, Australia (Table 1)",
-   "last_check_at": "2026-12-01T21:58:26.746468+00:00",
+   "last_check_at": "2026-12-02T03:54:21.079225+00:00",
    "state": "current",
    "last_error": null,
    "content_hash": "452189c344f08466c58c8d61280dffb5375f5a3f469471794580dd4a4112402f",
@@ -1036,251 +1036,251 @@
   "RBA_F1": {
    "publisher": "RBA",
    "title": "RBA Statistical Table F1.1 Interest Rates and Yields - Money Market",
-   "last_check_at": "2026-12-01T21:58:26.746468+00:00",
+   "last_check_at": "2026-12-02T03:54:21.079225+00:00",
    "state": "parse_failed",
    "last_error": "ValueError: series not found in workbook: ['FIRMMCRTD']"
   }
  },
  "revisions": [
   {
-   "series": "employment_population_ratio",
-   "period": "2024-04-01",
-   "old": 64.0200864,
-   "new": 64.0165416,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "series": "terms_of_trade_qoq",
+   "period": "2012-06-01",
+   "old": -1.0,
+   "new": -1.1,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2024-05-01",
-   "old": 64.0700356,
-   "new": 64.0639139,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "series": "terms_of_trade_qoq",
+   "period": "2014-06-01",
+   "old": -4.0,
+   "new": -4.1,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
+   "period": "2015-09-01",
+   "old": -2.0,
+   "new": -2.1,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2016-09-01",
+   "old": 4.5,
+   "new": 4.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2017-03-01",
+   "old": 3.8,
+   "new": 3.9,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2017-06-01",
+   "old": -4.3,
+   "new": -4.4,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2018-09-01",
+   "old": 1.5,
+   "new": 1.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2019-06-01",
+   "old": 3.3,
+   "new": 3.2,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2019-09-01",
+   "old": 1.0,
+   "new": 1.1,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2020-06-01",
+   "old": 1.6,
+   "new": 1.5,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2020-09-01",
+   "old": 1.0,
+   "new": 1.2,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2020-12-01",
+   "old": 3.4,
+   "new": 3.5,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2021-06-01",
+   "old": 10.2,
+   "new": 9.9,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2021-09-01",
+   "old": 0.1,
+   "new": 0.4,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2021-12-01",
+   "old": -7.7,
+   "new": -7.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2022-03-01",
+   "old": 8.4,
+   "new": 8.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2022-06-01",
+   "old": 8.4,
+   "new": 8.2,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2022-09-01",
+   "old": -5.0,
+   "new": -4.8,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2022-12-01",
+   "old": -3.4,
+   "new": -3.5,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2023-06-01",
+   "old": -5.7,
+   "new": -6.1,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2023-09-01",
+   "old": -3.0,
+   "new": -2.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
+   "period": "2023-12-01",
+   "old": 2.5,
+   "new": 2.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
+  },
+  {
+   "series": "terms_of_trade_qoq",
    "period": "2024-06-01",
-   "old": 64.0946999,
-   "new": 64.0850459,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": -2.5,
+   "new": -2.8,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2024-07-01",
-   "old": 64.262883,
-   "new": 64.2514933,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2024-08-01",
-   "old": 64.3050341,
-   "new": 64.3130868,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2024-09-01",
-   "old": 64.3937586,
-   "new": 64.392613,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": -3.0,
+   "new": -2.5,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2024-10-01",
-   "old": 64.2975468,
-   "new": 64.3232882,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2024-11-01",
-   "old": 64.2831384,
-   "new": 64.2957042,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2024-12-01",
-   "old": 64.407681,
-   "new": 64.4160858,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": 1.3,
+   "new": 1.4,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2025-01-01",
-   "old": 64.4183749,
-   "new": 64.4265503,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2025-02-01",
-   "old": 63.9506817,
-   "new": 63.9501605,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2025-03-01",
-   "old": 63.9697787,
-   "new": 63.9664645,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": -0.6,
+   "new": -0.9,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2025-04-01",
-   "old": 64.3514012,
-   "new": 64.3458066,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2025-05-01",
-   "old": 64.2331549,
-   "new": 64.2256127,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2025-06-01",
-   "old": 64.0447693,
-   "new": 64.0325444,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": -0.8,
+   "new": -1.2,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2025-07-01",
-   "old": 64.1463986,
-   "new": 64.1309171,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2025-08-01",
-   "old": 63.9835109,
-   "new": 63.9899041,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2025-09-01",
-   "old": 63.9570114,
-   "new": 63.9579457,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": -0.1,
+   "new": 0.3,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2025-10-01",
-   "old": 64.0224461,
-   "new": 64.0568858,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2025-11-01",
-   "old": 63.7602281,
-   "new": 63.7739433,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2025-12-01",
-   "old": 63.9322636,
-   "new": 63.9406447,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": 0.1,
+   "new": 0.9,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   },
   {
-   "series": "employment_population_ratio",
-   "period": "2026-01-01",
-   "old": 63.9608498,
-   "new": 63.9689232,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-02-01",
-   "old": 63.9404605,
-   "new": 63.9387928,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
+   "series": "terms_of_trade_qoq",
    "period": "2026-03-01",
-   "old": 63.9152944,
-   "new": 63.911744,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-04-01",
-   "old": 63.6713324,
-   "new": 63.6641116,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-05-01",
-   "old": 63.7573535,
-   "new": 63.7479092,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-06-01",
-   "old": 64.0223822,
-   "new": 64.0073123,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-07-01",
-   "old": 63.8509037,
-   "new": 63.8320784,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-08-01",
-   "old": 63.8796533,
-   "new": 63.8648674,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
-  },
-  {
-   "series": "employment_population_ratio",
-   "period": "2026-09-01",
-   "old": 63.6130534,
-   "new": 63.6108945,
-   "source": "ABS_LF_MAIN",
-   "detected_at": "2026-11-19T02:29:39.772329+00:00"
+   "old": 1.0,
+   "new": 0.6,
+   "source": "ABS_NA_KEY",
+   "detected_at": "2026-12-02T03:54:21.079225+00:00"
   }
  ],
  "errors": [
