@@ -2,7 +2,7 @@
  "ABS_NA_KEY": {
   "publisher": "ABS",
   "title": "Australian National Accounts: National Income, Expenditure and Product",
-  "last_check_at": "2026-12-16T21:12:54.560332+00:00",
+  "last_check_at": "2026-12-17T00:48:44.272668+00:00",
   "state": "current",
   "last_error": null,
   "content_hash": "347a023465a907cb2eeba50d45642cdd0254297ffe34c0a1f6138fea6029971d",
@@ -68,11 +68,11 @@
  "ABS_LF_MAIN": {
   "publisher": "ABS",
   "title": "Labour Force, Australia (Table 1)",
-  "last_check_at": "2026-12-16T21:12:54.560332+00:00",
+  "last_check_at": "2026-12-17T00:48:44.272668+00:00",
   "state": "current",
   "last_error": null,
-  "content_hash": "452189c344f08466c58c8d61280dffb5375f5a3f469471794580dd4a4112402f",
-  "last_success_at": "2026-11-19T02:29:39.772329+00:00",
+  "content_hash": "f0885587b20e6193cec778e6193ba46d343fcc34c9176a7649d7ddd273e3098c",
+  "last_success_at": "2026-12-17T00:48:44.272668+00:00",
   "parser_version": "0.1.0",
   "series_meta": {
    "unemployment_rate": {
@@ -97,16 +97,16 @@
     "frequency": "Month"
    }
   },
-  "download_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020001.xlsx",
-  "release_at": "2026-11-19T11:30:00+11:00",
-  "reference_period": "October 2026",
-  "next_release_date": "2026-12-17",
-  "final_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020001.xlsx"
+  "download_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020001.xlsx",
+  "release_at": "2026-12-17T11:30:00+11:00",
+  "reference_period": "November 2026",
+  "next_release_date": "2027-01-21",
+  "final_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020001.xlsx"
  },
  "RBA_F1": {
   "publisher": "RBA",
   "title": "RBA Statistical Table F1.1 Interest Rates and Yields - Money Market",
-  "last_check_at": "2026-12-16T21:12:54.560332+00:00",
+  "last_check_at": "2026-12-17T00:48:44.272668+00:00",
   "state": "parse_failed",
   "last_error": "ValueError: series not found in workbook: ['FIRMMCRTD']"
  }
